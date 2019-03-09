@@ -20,15 +20,25 @@ Aliseeks API дозволяє взаємодіяти з двома джерел�
 -------------------------------------------------------------------------------------------------------------
 Aliseeks API забезпечує пошук AliExpress, деталі продукту з варіаціями та інформацію про вантажі.
 -------------------------------------------------------------------------------------------------------------
+
 Це деякі функціональні можливості:
+
 • ProductsApi get_product  Get products details as an aggregated request from AliExpress in realtime.
-• ProductsApi get_product_details  Gets product details from AliExpress in realtime. 
+
+• ProductsApi get_product_details  Gets product details from AliExpress in realtime.
+
 • ProductsApi get_product_html_description  Get product HTML description from AliExpress in realtime.
+
 • ProductsApi get_product_shipping Gets product shipping information AliExpress in realtime.
+
 • ProductsApi get_product_skus Gets product skus / variation information from AliExpress in realtime. 
-• SearchApi realtime_search Searches AliExpress in realtime 
+
+• SearchApi realtime_search Searches AliExpress in realtime.
+
 • SearchApi search Uses the Aliseeks.com datasource which is continually updated from AliExpress.
+
 • SearchApi search_best_selling Retrieves best selling products from AliExpress in realtime.
+
 -------------------------------------------------------------------------------------------------------------
 В модулі example_func.py в папці examples наведений приклад роботи з API.
 
