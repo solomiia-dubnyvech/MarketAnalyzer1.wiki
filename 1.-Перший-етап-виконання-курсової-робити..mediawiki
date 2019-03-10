@@ -43,3 +43,49 @@
    • Необхідний аналітичний підхід до завдання.
    • Розробка ефективного аналізатора.
 ------------------------------------------------------------
+
+3. Опис функціональних можливостей API
+
+API для пошуку продукту AliExpress та API отримання деталей продукту.
+-------------------------------------------------------------------------------------------------------------
+Цей пакет Python автоматично створюється проектом [OpenAPI Generator] (https://openapi-generator.tech):
+
+- Версія API: 1.0.0
+- Версія пакету: 1.0.2
+- Пакунок збірки: org.openapitools.codegen.languages.PythonClientCodegen
+-------------------------------------------------------------------------------------------------------------
+
+API Aliseeks є загальнодоступним REST API. API дозволяє отримувати дані Aliseeks під різними URL-адресами ресурсів і також вказує помилки API:
+Будь-що інше, ніж код стану відповіді 200, буде вказувати на помилку. 403 - Заборонений доступ (може не мати доступу до API), 422 - Проблема з органом запиту, 429 - Перевищення допустимої кількості запитів (оновлення підписки), 500 - Проблема внутрішнього сервера (зверніться до нас, якщо це продовжиться). Помилки можуть бути прочитані з відповіді тіла JSON API або можуть бути прочитані з заголовків: x-error-code, x-error-Detailed-message.
+
+-------------------------------------------------------------------------------------------------------------
+Aliseeks API дозволяє взаємодіяти з двома джерелами даних:
+
+• Дані в реальному часі - Прямий запит на AliExpress для отримання живих даних.
+
+• Дані не в реальному часі - походить з періодично оновлюваного джерела даних Aliseek. 
+
+-------------------------------------------------------------------------------------------------------------
+Aliseeks API забезпечує пошук AliExpress, деталі продукту з варіаціями та інформацію про вантажі.
+-------------------------------------------------------------------------------------------------------------
+
+Це деякі функціональні можливості:
+
+• ProductsApi get_product  Get products details as an aggregated request from AliExpress in realtime.
+
+• ProductsApi get_product_details  Gets product details from AliExpress in realtime.
+
+• ProductsApi get_product_html_description  Get product HTML description from AliExpress in realtime.
+
+• ProductsApi get_product_shipping Gets product shipping information AliExpress in realtime.
+
+• ProductsApi get_product_skus Gets product skus / variation information from AliExpress in realtime. 
+
+• SearchApi realtime_search Searches AliExpress in realtime.
+
+• SearchApi search Uses the Aliseeks.com datasource which is continually updated from AliExpress.
+
+• SearchApi search_best_selling Retrieves best selling products from AliExpress in realtime.
+
+-------------------------------------------------------------------------------------------------------------
+В модулі example_func.py в папці examples наведений приклад роботи з API.
