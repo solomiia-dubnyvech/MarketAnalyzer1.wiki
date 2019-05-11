@@ -1,1 +1,1 @@
-Welcome to the Book-project wiki!
+Welcome to the AliAnalyzer wiki!
