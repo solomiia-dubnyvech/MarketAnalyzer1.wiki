@@ -20,5 +20,6 @@
 
  Рекомендації: список з очікуваним успіхом товарів, де кожен товар описаний так - {product: {"predictable orders": , "predictable profit": }}, де очікувана к-сть замовлень отримується за фомулою ((к-сть проданого продуктів / к-сть проданого найкращого продукту) * продукт у списку бажань + к-сть проданого продуктів)
 
-=Модулі програми знаходяться тут: https://github.com/yana-miia/ali_analyzer
-[[https://github.com/yana-miia/ali_analyzer|тут]].=
+=Модулі проекту=
+Модулі програми знаходяться тут: https://github.com/yana-miia/ali_analyzer
+[[https://github.com/yana-miia/ali_analyzer|тут]].
