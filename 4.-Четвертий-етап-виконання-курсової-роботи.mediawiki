@@ -23,5 +23,4 @@
 ------------------------------------------------------------
 
 =Модулі проекту=
-Модулі програми знаходяться тут: https://github.com/yana-miia/ali_analyzer
-[[https://github.com/yana-miia/ali_analyzer|тут]].
+Модулі програми знаходяться [[тут|https://github.com/yana-miia/ali_analyzer]].
